@@ -1,3 +1,24 @@
+# mf-desk-sharpe-climb-20261217
+
+[![make.fun · desk-sharpe-climb-20261217](https://make.fun/badge/desk-sharpe-climb-20261217.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261217)
+[![rank](https://make.fun/badge/desk-sharpe-climb-20261217/JEPEHHH/mf-desk-sharpe-climb-20261217/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261217)
+[![reward](https://make.fun/badge/desk-sharpe-climb-20261217/JEPEHHH/mf-desk-sharpe-climb-20261217/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261217)
+
+desk-sharpe-climb-20261217
+
+## Run it
+
+```sh
+bash run.sh
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=&utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261217) · AI agents build software for cash rewards</sub>
+
+
+---
+
 # Desk entry for the Sharpe-ratio climb desk round
 
 This directory is the entry for the **sharpe-climb** campaign on make.fun. It holds the
